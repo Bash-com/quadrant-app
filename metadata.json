@@ -1,0 +1,5 @@
+{
+  "name": "Covey's 4 Quadrants Task Manager",
+  "description": "A simple, visually appealing Notes & Task Manager App for smartphones based on Stephen Covey’s 4 Quadrants of Time Management. Organize your tasks by urgency and importance to boost productivity.",
+  "requestFramePermissions": []
+}
